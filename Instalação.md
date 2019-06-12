@@ -1,13 +1,13 @@
 # FME Workbench
 
-É necessário ter o FME Workbench 2018 ([SAFE Software](https://www.safe.com/)) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
+É necessário ter o [FME Workbench 2018](https://www.safe.com/) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
 
 É necessária uma licença válida do FME Workbench.
 
 # Instalação do NodeJS
 
 O serviço do FME Manager foi testado no NodeJS versão 10.14. Instalar esta versão, ou versão LTS superior.
-É necessário o NodeJS, e o NPM (https://www.npmjs.com/), normalmente instalados juntos.
+É necessário o NodeJS, e o [NPM](https://www.npmjs.com/), normalmente instalados juntos.
 
 ## Windows
 
