@@ -35,6 +35,8 @@ Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e e
 
 Navegar até a pasta  e executar o comando `npm install` para instalar as dependências do serviço. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
+[[images/npm_install.png|npm_install]]
+
 Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 1. Qual endereço de IP do banco de dados PostgreSQL? (se o banco de dados for local colocar localhost)
 2. Qual a porta do banco de dados PostgreSQL?
