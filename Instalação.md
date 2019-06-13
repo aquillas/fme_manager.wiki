@@ -33,6 +33,7 @@ Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e e
 
 [[images/download_repositorio.png|download_repositorio]]
 
+
 Navegar até a pasta  e executar o comando `npm install` para instalar as dependências do serviço. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
 
 [[images/npm_install.png|npm_install]]
