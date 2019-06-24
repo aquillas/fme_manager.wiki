@@ -11,4 +11,4 @@
 
 [[5- Cliente QGIS (DSGTools)| Cliente DSGTools ]]
 
-[[6- Documentação da API|Documentação da API HTTP]]
+[[6- Apêndices|Documentação da API HTTP]]
