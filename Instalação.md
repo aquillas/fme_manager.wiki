@@ -56,7 +56,7 @@ Executar o comando `npm run config` para configurar o serviço. Para abrir a jan
 9. Qual a senha deste usuário?
 10. Deseja criar o banco de dados do FME Manager? (responder sim em caso de primeira instalação)
 
-Ao final, se tudo ocorrer bem e não houver erros aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
+Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
 
 [[images/final_configuracao.png|final_configuracao]]
 
