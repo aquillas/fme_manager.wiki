@@ -38,7 +38,13 @@ Navegar até a pasta  e executar o comando `npm install` para instalar as depend
 
 [[images/npm_install.png|npm_install]]
 
-Executar o comando `npm run config` para configurar o serviço. Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
+
+Executar o comando `npm run config` para configurar o serviço. Para abrir a janela de comando dentro da pasta segure a tecla `shift` e precione o botão direito do mouse.
+
+[[images/janela_comando.png|janela_comando]]
+
+ Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
+
 1. Qual endereço de IP do banco de dados PostgreSQL? (se o banco de dados for local colocar localhost)
 2. Qual a porta do banco de dados PostgreSQL?
 3. Qual o nome do usuário com permissão de criação de banco do PostgreSQL?
@@ -50,6 +56,10 @@ Executar o comando `npm run config` para configurar o serviço. Uma série de pe
 9. Qual a senha deste usuário?
 10. Deseja criar o banco de dados do FME Manager? (responder sim em caso de primeira instalação)
 
-Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
+Ao final, se tudo ocorrer bem e não houver erros aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
+
+[[images/final_configuracao.png|final_configuracao]]
+
+ Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
 
 Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em background utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).
