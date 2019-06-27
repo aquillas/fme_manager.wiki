@@ -7,7 +7,7 @@
 # Instalação do NodeJS
 
 O serviço do FME Manager foi testado no NodeJS versão 10.14. Instalar esta versão, ou versão LTS superior.
-É necessário o NodeJS, e o [NPM](https://www.npmjs.com/), normalmente instalados juntos.
+É necessário o NodeJS, e o [NPM](https://www.npmjs.com/), normalmente instalados juntos:
 
 ## Windows
 
