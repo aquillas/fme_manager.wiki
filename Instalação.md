@@ -1,6 +1,6 @@
 # FME Workbench
 
-É necessário ter o [FME Workbench 2018](https://www.safe.com/) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
+É necessário ter o [FME Workbench](https://www.safe.com/) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
 
 É necessária uma licença válida do FME Workbench.
 
@@ -27,7 +27,7 @@ Em seguida, rodar o comando:
 
 # Instalação do Serviço FME Manager
 
-É necessário que exista um banco de dados PostgreSQL instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6
+É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6
 
 Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e extrair a pasta com o conteúdo.
 
