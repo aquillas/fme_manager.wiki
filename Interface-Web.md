@@ -1,6 +1,9 @@
+
+Através da _interface web_ o usuário consegue gerenciar o FME Manager, criar as categorias para as rotinas, cadastrar as rotinas e rodar e atualiza-las, além de rodar o serviço. 
+
 # Login
 
-Para acessar a Interface Web basta acessar o endereço `/client`. Este endereço levará a tela de Login do sistema.
+ Para acessar a Interface Web basta acessar o endereço `/client`. Este endereço levará a tela de Login do sistema. 
 
 O usuário e senha deve ser o administrador cadastrado durante a configuração do sistema.
 
