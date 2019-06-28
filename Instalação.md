@@ -29,32 +29,47 @@ Em seguida, rodar o comando:
 
 É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6
 
+
 Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e extrair a pasta com o conteúdo.
 
 [[images/download_repositorio.png|download_repositorio]]
 
+## Configuração do Proxy
 
-Navegar até a pasta  e executar o comando `npm install` para instalar as dependências do serviço. É necessário acesso a internet. Dependendo da rede pode ser necessário a configuração de proxy.
+Para instalar o serviço é necessário acesso a internet e dependendo da rede utilizada pode ser necessário a configuração de proxy.
 
-[[images/npm_install.png|npm_install]]
-
-
-Executar o comando `npm run config` para configurar o serviço. Para abrir a janela de comando dentro da pasta segure a tecla `shift` e precione o botão direito do mouse.
+Para execultar o comando o usuário deverá abrir a janela de comando dentro da pasta. Segurando a tecla `shift` e precionando o botão direito do mouse aparecerá uma opção para abrir a janela de comando.
 
 [[images/janela_comando.png|janela_comando]]
 
+Caso o Proxy esteja configurado com usuário e senha execultar o comando `npm config set https-proxy http://<username>:<password>@proxy:Port`
+
+[[images/configurar_proxy.png|configurar_proxy]]
+
+Caso o Proxy não peça usuário e senha execultar o comando `npm config set https-proxy http://@proxy:Port`
+
+[[images/configurar_proxy_2.png|configurar_proxy_2]]
+
+Navegar até a pasta  e executar o comando `npm install` para instalar as dependências do serviço. 
+
+[[images/npm_install.png|npm_install]]
+
+Executar o comando `npm run config` para configurar o serviço. 
+
  Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 
-1. Qual endereço de IP do banco de dados PostgreSQL? (se o banco de dados for local colocar localhost)
-2. Qual a porta do banco de dados PostgreSQL?
-3. Qual o nome do usuário com permissão de criação de banco do PostgreSQL?
-4. Qual a senha deste usuário?
-5. Qual o nome do banco de dados para gerência do FME Manager?
-6. Qual o caminho para a instalação do FME Workbench? (caso esteja definida a variável de ambiente inserir _fme_)
-7. Em qual porta será executado o serviço do FME Manager?
-8. Qual o nome do usuário para um usuário interno de administração do FME Manager?
-9. Qual a senha deste usuário?
-10. Deseja criar o banco de dados do FME Manager? (responder sim em caso de primeira instalação)
+Pergunta  |  Descrição |  Exemplo  
+-------------------|:----------------:|-------------------------------
+1. Qual endereço de IP do banco de dados PostgreSQL? |Inserir o endereço de IP do servidor de criação de banco de dados | [[images/pergunta_1.png|pergunta_1]]
+2. Qual a porta do banco de dados PostgreSQL?|Porta padrão 5432
+3. Qual o nome do usuário com permissão de criação de banco do PostgreSQL?| Inserir o nome do usuário com permissão de criação no PostgreSQL
+4. Qual a senha deste usuário?| Inserir a senha criada para o usuário
+5. Qual o nome do banco de dados para gerência do FME Manager?| Colocar o nome do banco de dados que será criado
+6. Qual o caminho para a instalação do FME Workbench? |Caso esteja definida a variável de ambiente inserir _fme_|
+7. Em qual porta será executado o serviço do FME Manager?| Porta padrão 3014
+8. Qual o nome do usuário para um usuário interno de administração do FME Manager?| Criar usuário para admistrador interno
+9. Qual a senha deste usuário?| Criar senha para o usuário
+10. Deseja criar o banco de dados do FME Manager?|Responder sim em caso de primeira instalação
 
 Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
 
