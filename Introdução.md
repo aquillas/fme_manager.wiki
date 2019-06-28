@@ -1,2 +1,1 @@
-O Gerenciador do FME, foi desenvolvido pelo 1º Centro de Geoinformação (1º CGEO), com a finalidade de resolver os seguintes problemas:
-1.  
+O FME Manager foi desenvolvido pelo 1º Centro de Geoinformação (1º CGEO), que está subordinada a Diretoria de Serviço Geográfico (DSG) a fim de otimizar o produção cartográfica nas OMDS/DSG. Este tutorial está dividido em subcapítulos com o passo a passo desde de como realizar a instalação do serviço, configurar suas dependências, cadastrar as rotinas utilizadas, configurar os parâmetros e a sua utilização.
