@@ -58,9 +58,9 @@ Executar o comando `npm run config` para configurar o serviço.
 
  Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 
-Pergunta  |  Descrição |  Exemplo  
--------------------|:----------------:|-------------------------------
-1. Qual endereço de IP do banco de dados PostgreSQL? |Inserir o endereço de IP do servidor de criação de banco de dados | [[images/pergunta_1.png|pergunta_1]]
+Pergunta  |  Descrição |   
+:-------------------:|:-------------------------:
+1. Qual endereço de IP do banco de dados PostgreSQL? |Inserir o endereço de IP do servidor de criação de banco de dados
 2. Qual a porta do banco de dados PostgreSQL?|Porta padrão 5432
 3. Qual o nome do usuário com permissão de criação de banco do PostgreSQL?| Inserir o nome do usuário com permissão de criação no PostgreSQL
 4. Qual a senha deste usuário?| Inserir a senha criada para o usuário
@@ -73,8 +73,9 @@ Pergunta  |  Descrição |  Exemplo
 
 Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
 
-[[images/final_configuracao.png|final_configuracao]]
+[[images/final_config.png|final_config]]
+
 
  Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
 
-Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em background utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).
+Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em _background_ utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).
