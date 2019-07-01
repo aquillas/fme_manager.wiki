@@ -8,6 +8,8 @@
 
 [3.1 - Instalação do FME Desktop](https://github.com/aquillas/fme_manager/wiki/Instala%C3%A7%C3%A3o#fme-workbench)  
 [3.2 - Instalação do Nodes Js](https://github.com/aquillas/fme_manager/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-do-nodejs)  
+[3.3 - Instalação do Serviço FME Manager](https://github.com/aquillas/fme_manager/wiki/Instala%C3%A7%C3%A3o#instala%C3%A7%C3%A3o-do-servi%C3%A7o-fme-manager)  
+[3.4 - Configuração de Proxy](https://github.com/aquillas/fme_manager/wiki/Instala%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-do-proxy)  
 
 
 ### [4- Configuração rotina FME](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME)
