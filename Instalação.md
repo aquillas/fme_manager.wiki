@@ -1,6 +1,6 @@
 # FME Workbench
 
-É necessário ter o [FME Workbench](https://www.safe.com/) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
+É necessário ter o [FME Workbench 2019](https://www.safe.com/) instalado na máquina que executará o serviço do FME Manager. Idealmente deve ser configurada a variável de ambiente _fme_ para o local de instalação.
 
 É necessária uma licença válida do FME Workbench.
 
