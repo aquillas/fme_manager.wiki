@@ -14,8 +14,8 @@
 
 ### [4- Configuração rotina FME](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME)
 
-[4.1 - Pré requisitos](https://github.com/1cgeo/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#pr%C3%A9-requisitos)  
-[4.2 - Configuração de parâmetros](https://github.com/1cgeo/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#configura%C3%A7%C3%A3o-de-par%C3%A2metros)
+[4.1 - Criação de Parâmetro de _Log_](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#cria%C3%A7%C3%A3o-do-par%C3%A2metro-de-log)  
+[4.2 - Configuração de parâmetros](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#configura%C3%A7%C3%A3o-de-par%C3%A2metros)
 
 ### [5- Interface Web](https://github.com/aquillas/fme_manager/wiki/Interface-Web)
 
