@@ -19,7 +19,9 @@ Após a criação existirá um _link_ para o novo parâmetro, que também pode s
 
 O  FME Manager é baseado em preenchimento dos parâmetros publicados. Desta forma o desenvolvedor de rotinas do FME deve preparar os parâmetros de forma que seja simples para o usuário realizar o preenchimento. O tipo deve ser mantido como _text_, porém o desenvolvedor deve fornecer um texto mais intuitivo para o _Prompt_.
 
+
 [[images/criacao_parametros.PNG|criacao_parametros]]
+
 
 Parâmetros que o usuário não deve preencher devem ser convertidos para privado (botão direito sobre o parâmetro e _Convert to Private Parameter_)
 
