@@ -1,4 +1,4 @@
-# Criação do parâmetro de _Log_
+# Criação do parâmetro _Log_
 
 A rotina do FME tem como pré requisito ter o parâmetro de _log_ criado.
 

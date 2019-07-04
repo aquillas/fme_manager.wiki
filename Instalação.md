@@ -27,7 +27,7 @@ Em seguida, rodar o comando:
 
 # Instalação do Serviço FME Manager
 
-É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6 e 10.6
+É necessário que exista um banco de dados [PostgreSQL](https://www.postgresql.org/download/) instalado. Não necessariamente precisa ser na mesma máquina que o serviço do FME Manager, porém deve ser possível ter o acesso via rede. O serviço foi testado nas versões 9.5, 9.6, 10.6 e 11.1 .
 
 
 Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e extrair a pasta com o conteúdo.
@@ -56,6 +56,9 @@ Navegar até a pasta  e executar o comando `npm install` para instalar as depend
 
 Executar o comando `npm run config` para configurar o serviço. 
 
+[[images/npm_run_config.PNG|npm_run_config]]
+
+
  Uma série de perguntas será feita e ao final o banco de dados PostgreSQL que persiste os dados do serviço e o arquivo de configuração _.env_ serão criados. As seguintes perguntas serão feitas:
 
 Perguntas  |  Descrição
@@ -79,4 +82,4 @@ Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens in
 
  Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
 
-Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em _background_ utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).
+Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em segundo plano (_background_)  utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).

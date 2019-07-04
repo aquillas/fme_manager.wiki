@@ -1,9 +1,11 @@
 
-Através da _interface web_ o usuário consegue gerenciar o FME Manager, criar as categorias para as rotinas, cadastrar as rotinas e rodar e atualiza-las, além de rodar o serviço. 
+Através da _interface web_ o usuário consegue gerenciar o FME Manager, criar categorias para as rotinas, cadastrar as rotinas e atualiza-las, além de utilizar o serviço. 
 
 # Login
 
- Para acessar a Interface Web basta acessar o endereço `/client`. Este endereço levará a tela de Login do sistema. 
+ Para acessar a _interface Web_ basta utilizar um navegador de _internet_, onde o usuário vai entrar com endereço de IP do servidor onde esta instalado o serviço, sua porta `/client`. Este endereço levará a tela de Login do sistema.
+
+ [[/images/endereco_web.PNG|endereco_web]] 
 
 O usuário e senha deve ser o administrador cadastrado durante a configuração do sistema.
 
@@ -11,7 +13,7 @@ O usuário e senha deve ser o administrador cadastrado durante a configuração 
 
 # Cadastramento de categoria
 
-Antes de cadastrar uma rotina do FME deve ser criado a categoria no qual ela pertence. No menu lateral em _Categorias_ pode ser adicionada uma nova categoria ou editada uma já existente.
+Antes de cadastrar uma rotina do FME deve ser criado a categoria no qual ela pertence. No menu lateral em _Categorias_ pode ser adicionada uma nova categoria ou editar uma já existente.
 
 [[/images/categorias.PNG|Categorias]]
 
@@ -19,11 +21,11 @@ Antes de cadastrar uma rotina do FME deve ser criado a categoria no qual ela per
 
 Antes de cadastrar uma nova rotina (Workspace) verificar a seção sobre [[Configuração rotina FME|Configuração rotina FME]].
 
-Uma vez configurada a rotina, no menu lateral acessar _Inserir Workspace_, onde os metadados da rotina devem ser cadastrados.
+Uma vez realizadas as configurações das rotina, acessar no menu lateral _Inserir Workspace_, onde os metadados da rotina devem ser cadastrados.
 
 [[/images/nova_workspace.PNG|Nova_Workspace]]
 
-Ao clicar em _Enviar_ a nova Workspace estará cadastrada e já pode ser acessada pelos usuários.
+Ao clicar em _Enviar_ a nova Workspace estará cadastrada e já pode ser acessada pelos usuários. Atenção, uma vez cadastrada a rotina não pode ser excluída através da _interface web_, podendo o admistrador torná-la não acessível.
 
 Atentar para o campo _Data de criação_, pois o FME Manager utiliza tal campo para estabeler qual a versão mais recente de uma determinada rotina.
 
@@ -59,7 +61,7 @@ O administrador do sistema pode verificar as rotinas executadas até o momento, 
 
 # Administração de rotinas
 
-Os metadados de uma Workspace podem ser editados na seção _Workspaces_ no menu lateral.
+Os metadados das Workspaces podem ser editados na seção _Workspaces_ no menu lateral.
 
 [[/images/adm_workspace.PNG|Administra_Workspace]]
 
