@@ -17,7 +17,7 @@ Para utilização do parâmetro _dbarea_ deve ser configurado na rotina do FME a
 
 [[/images/where_condition.PNG|Where_condition]]
 
-Para o correto funcionamento da integração com o SAP a rotina deve possuir no máximo esses 4 parâmetros padrão.
+Para o correto funcionamento da integração com o SAP a rotina deve possuir no mínimo esses 4 parâmetros padrão.
 
 # Configuração SAP
 
