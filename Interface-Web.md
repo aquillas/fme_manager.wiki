@@ -47,11 +47,6 @@ A partir da Interface Web pode-se executar as rotinas. No menu lateral acessar _
 
 O parâmetro _LOG FILE_ pode ser mantido em branco, o serviço do FME Manager preencherá dinâmicamente tal parâmetro.
 
-Caso se queira utilizar o FME Manager integrado ao QGIS verificar as seguintes seções:
-
-* [[Integração com SAP|Integração SAP]]
-
-* [[Cliente QGIS (DSGTools)|Cliente DSGTools]]
 
 # Logs
 
