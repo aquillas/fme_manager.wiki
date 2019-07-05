@@ -1,4 +1,4 @@
-O FME Manager foi desenvolvido pelo 1º Centro de Geoinformação (1º CGEO), que está subordinada a Diretoria de Serviço Geográfico (DSG),  a fim de otimizar a produção cartográfica nas OMDS/DSG. Suas vatangens são:
+O FME Manager foi desenvolvido pelo 1º Centro de Geoinformação (1º CGEO), subordinado a Diretoria de Serviço Geográfico (DSG),  a fim de otimizar a produção cartográfica nas OMDS/DSG. Suas vatangens são:
 
 1. Versionamento e centralização de rotinas do FME;
 2. Elimina a necessidade da instalação do FME Workbench em cada cliente;
