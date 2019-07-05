@@ -15,17 +15,17 @@
 ### [4- Configuração rotina FME](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME)
 
 [4.1 - Criação de Parâmetro de _Log_](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#cria%C3%A7%C3%A3o-do-par%C3%A2metro-de-log)  
-[4.2 - Configuração de parâmetros](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#configura%C3%A7%C3%A3o-de-par%C3%A2metros)
+[4.2 - Configuração de Parâmetros](https://github.com/aquillas/fme_manager/wiki/Configura%C3%A7%C3%A3o-rotina-FME#configura%C3%A7%C3%A3o-de-par%C3%A2metros)
 
 ### [5- Interface Web](https://github.com/aquillas/fme_manager/wiki/Interface-Web)
 
 [ 5.1 - Login](https://github.com/aquillas/fme_manager/wiki/Interface-Web#login)  
-[ 5.2 - Cadastramento de categoria](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-categoria)  
-[5.3 - Cadastramento de rotina](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-rotina)  
-[5.4 - Cadastramento de nova versão](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-nova-vers%C3%A3o)  
-[5.5 - Execução de rotinas](https://github.com/aquillas/fme_manager/wiki/Interface-Web#execu%C3%A7%C3%A3o-de-rotinas)   
+[ 5.2 - Cadastramento de Categoria](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-categoria)  
+[5.3 - Cadastramento de Rotina](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-rotina)  
+[5.4 - Cadastramento de Nova Versão](https://github.com/aquillas/fme_manager/wiki/Interface-Web#cadastramento-de-nova-vers%C3%A3o)  
+[5.5 - Execução de Rotinas](https://github.com/aquillas/fme_manager/wiki/Interface-Web#execu%C3%A7%C3%A3o-de-rotinas)   
 [5.6 - Logs](https://github.com/aquillas/fme_manager/wiki/Interface-Web#logs)  
-[5.7 - Administração de rotinas](https://github.com/aquillas/fme_manager/wiki/Interface-Web#administra%C3%A7%C3%A3o-de-rotinas)  
+[5.7 - Administração de Rotinas](https://github.com/aquillas/fme_manager/wiki/Interface-Web#administra%C3%A7%C3%A3o-de-rotinas)  
 
 ### [6- Cliente QGIS (DSGTools)](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools)
 
@@ -36,7 +36,7 @@
 ### [7- Integração com SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP)
 
 [7.1 - SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#sap)  
-[7.2 - Configuração rotina FME](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#configura%C3%A7%C3%A3o-rotina-fme)  
+[7.2 - Configuração Rotina FME](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#configura%C3%A7%C3%A3o-rotina-fme)  
 [7.3 - Configuração SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#configura%C3%A7%C3%A3o-rotina-fme)  
 
 
