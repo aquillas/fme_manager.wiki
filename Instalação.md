@@ -38,15 +38,15 @@ Realizar o download do  [repositório](https://github.com/1cgeo/fme_manager) e e
 
 Para instalar o serviço é necessário acesso a internet e dependendo da rede utilizada pode ser necessário a configuração de proxy.
 
-Para execultar o comando o usuário deverá abrir a janela de comando dentro da pasta. Segurando a tecla `shift` e precionando o botão direito do mouse aparecerá uma opção para abrir a janela de comando.
+Para executar o comando o usuário deverá abrir a janela de comando dentro da pasta. Segurando a tecla `shift` e pressionando o botão direito do mouse aparecerá uma opção para abrir a janela de comando.
 
 [[images/janela_comando.png|janela_comando]]
 
-Caso o Proxy esteja configurado com usuário e senha execultar o comando `npm config set https-proxy http://<username>:<password>@proxy:Port`
+Caso o Proxy esteja configurado com usuário e senha executar o comando `npm config set https-proxy http://<username>:<password>@proxy:Port`
 
 [[images/configurar_proxy.PNG|configurar_proxy]]
 
-Caso o Proxy não peça usuário e senha execultar o comando `npm config set https-proxy http://@proxy:Port`
+Caso o Proxy não peça usuário e senha executar o comando `npm config set https-proxy http://@proxy:Port`
 
 [[images/configurar_proxy_2.PNG|configurar_proxy_2]]
 
