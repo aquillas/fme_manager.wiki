@@ -1,4 +1,3 @@
-# DSGTools
 
 Para utilização do cliente QGIS é necessário ter o _plugin_ [DSGTools 4](https://github.com/dsgoficial/DsgTools/) instalado. Essa versão é compatível com o [QGIS 3](https://www.qgis.org/).
 
@@ -6,7 +5,7 @@ Para utilização do cliente QGIS é necessário ter o _plugin_ [DSGTools 4](htt
 
 As rotinas cadastradas no FME Manager podem ser executadas a partir de um processo disponibilizado pelo DSGTools.
 
-Na Caixa de Ferramentas de Processamento, acessar o _provider_ DSGTools, e na categoria _Other Algoritms_ existe o processo _Run Remote FME Workspace_.
+Na Caixa de Ferramentas de Processamento, acessar o _provider_ DSGTools, e na categoria _Outros algoritmos_ existe o processo _Executar FME Workspace Remotamente_.
 
 [[/images/processo_dsgtools.PNG|Processo_DSGTools]]
 

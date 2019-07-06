@@ -1,6 +1,6 @@
 # Criação do parâmetro _Log_
 
-A rotina do FME tem como pré requisito ter o parâmetro de _log_ criado.
+Para o correto funcionamento das rotinas do FME dentro do sistema, é necessária a criação do parâmetro de _log_
 
 O parâmetro pode ser criado no painel _Navigator_, em _Workspace Parameters_, _Logging_, _Log File_. Com o botão direto executar _Create User Parameter_.
 
@@ -27,7 +27,7 @@ Parâmetros que o usuário não deve preencher devem ser convertidos para privad
 
 [[/images/parametros.PNG|Parâmetros]]
 
-No curso avançado do FME Desktop 2018 disponibilizado pela SAFE ([link](https://www.safe.com/training/recorded/fme-desktop-2018-advanced-training/)) existe uma seção específica sobre configuração de parâmetros (_Advanced Parameter Use_)
+No curso avançado do FME Desktop 2019 disponibilizado pela SAFE ([link](https://www.safe.com/training/recorded/fme-desktop-2018-advanced-training/)) existe uma seção específica sobre configuração de parâmetros (_Advanced Parameter Use_)
 
 Em caso de uso do FME Manager integrado ao Sistema de Apoio a Produção verificar a seção [[Integração com SAP|Integração SAP]].
 

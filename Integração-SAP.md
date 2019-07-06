@@ -23,9 +23,7 @@ Para o correto funcionamento da integração com o SAP a rotina deve possuir no 
 
 De modo a habilitar um conjunto de rotinas do FME Manager em uma etapa de produção deve-se preencher a tabela _perfil fme_ no SAP.
 
-Deve ser preenchido o servidor do serviço do FME Manager (com porta), o ID da categoria a ser disponibilizada, e a etapa de produção no qual a rotina será disponibilizada.
-
-Em caso de necessidade de disponibilização de mais de uma categoria ela pode ser separada por vírgula.
+Deve ser preenchida a etapa da produção na qual a rotina será disponibilizada, o endereço do servidor onde está instalado o serviço do FME Manager, sua porta e o identifcador (Id) da categoria que vai ser utilizada. Caso seja necessário disponibilizar mais de uma categoria os Ids devem estar separados por vírgula.
 
 [[/images/perfil_fme.PNG|Perfil_FME]]
 
