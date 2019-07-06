@@ -51,6 +51,6 @@ Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens in
 [[images/final_config.PNG|final_config]]
 
 
- Caso já exista o arquivo .env essa configuração retornará um erro. Caso já exista o banco o usuário selecione que deseja criar um banco também retornará um erro.
+ Será criado o arquivo .env, caso ele já exista essa configuração retornará um erro. Caso já exista o banco de dados e o usuário selecionar que deseja criar um banco também retornará um erro.
 
 Executar o comando `npm run dev` para iniciar o serviço. Caso deseje iniciar o serviço em segundo plano (_background_)  utilizar o comando `npm run production`, que executará o serviço com o nome _fme_manager_ utilizando [PM2](http://pm2.keymetrics.io/).
