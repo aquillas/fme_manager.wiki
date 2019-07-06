@@ -5,8 +5,6 @@ Através da _interface web_ o usuário consegue gerenciar o FME Manager, criar c
 
  Para acessar a _interface Web_ basta utilizar um navegador de _internet_, onde o usuário vai entrar com endereço de IP do servidor onde esta instalado o serviço, sua porta `/client`. Este endereço levará a tela de Login do sistema.
 
- [[/images/endereco_web.PNG|endereco_web]] 
-
 O usuário e senha deve ser o administrador cadastrado durante a configuração do sistema.
 
 [[/images/login.PNG|login]]
@@ -45,7 +43,7 @@ A partir da Interface Web pode-se executar as rotinas. No menu lateral acessar _
 
 [[/images/executa_workspace.PNG|Executa_Workspace]]
 
-O parâmetro _LOG FILE_ pode ser mantido em branco, o serviço do FME Manager preencherá dinâmicamente tal parâmetro.
+O parâmetro _LOG FILE_ pode ser mantido em branco, o serviço do FME Manager preencherá dinamicamente tal parâmetro.
 
 
 # Logs
