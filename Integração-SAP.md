@@ -27,4 +27,8 @@ Deve ser preenchida a etapa da produção na qual a rotina será disponibilizada
 
 [[/images/perfil_fme.PNG|Perfil_FME]]
 
+# Utilização no SAP
+
+O usuário apenas ficará encarregado de executar a rotina cadastradas dentro de determinada etapa pelo administrador do sistema.
+
 
