@@ -46,7 +46,7 @@ Perguntas  |  Descrição
 10 - Deseja criar o banco de dados do FME Manager?  |  Responder sim em caso de primeira instalação
 
 
-Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o bando de dados foi criado com sucesso.
+Ao final, se tudo ocorrer bem e não houver erros, aparecerão duas mensagens informando que o arquivo de configuração foi criado com sucesso e o banco de dados foi criado com sucesso.
 
 [[images/final_config.PNG|final_config]]
 
