@@ -12,4 +12,4 @@
 
 [[Cliente QGIS (DSGTools)|Cliente DSGTools]]
 
-[[Documentação da API|Documentação da API HTTP]]
+[[Apêndices|Documentação da API HTTP]]
