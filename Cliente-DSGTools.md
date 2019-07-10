@@ -16,3 +16,14 @@ No processo deve ser preenchido o endereço do servidor que está executando o s
 O parâmetro _LOG FILE_ pode ser mantido em branco, o serviço do FME Manager preencherá dinâmicamente tal parâmetro.
 
 Somente estarão disponíveis as últimas versões de cada workspace cadastrada no FME Manager.
+
+# Utilizando o FME Manager pelo DSGTools
+
+O usuário deve preencher as configurações do sistema, todos os parâmetros que estiverem disponíveis (se estiver com parâmetro de _log_ este é o único que não deve ser preenchido) e clicar no botão executar.
+
+[[images/dsgtools_fme.PNG|dsgtools_fme]]
+
+Ao final será criada uma camada de _flags_ a serem corrigidas.
+
+[[images/geração_flags.PNG|geração_flags]]
+

@@ -29,6 +29,20 @@ Deve ser preenchida a etapa da produção na qual a rotina será disponibilizada
 
 # Utilização no SAP
 
-O usuário apenas ficará encarregado de executar a rotina cadastradas dentro de determinada etapa pelo administrador do sistema.
+O usuárioprecisa realizar o _Login_ na ferramenta de produção no QGIS.
+
+[[images/entrada_sap.PNG|entrada_sap]]
+
+Logo em seguida, aparecerá a janela de execução de tarefas. No botão _rotinas_ o usuário poderá visualizar as rotinas que estarão disponíveis para o uso durante aquela tarefa.
+
+[[images/Janela_tarefas.PNG|Janela_tarefas]]
+
+Depois de escolher a rotina desejada precionar o botão _executar_. Ao final do processo aparecerá uma janela informando a quantidade de alterações criadas no banco de dados.
+
+[[images/execucao_SAP.PNG|execucao_SAP]]
+
+Ao final aparecerá as _flags_ a serem corrigidas.
+
+[[imges/flag.PNG|flag]]
 
 
