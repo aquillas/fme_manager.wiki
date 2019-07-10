@@ -35,7 +35,7 @@ O usuárioprecisa realizar o _Login_ na ferramenta de produção no QGIS.
 
 Logo em seguida, aparecerá a janela de execução de tarefas. No botão _rotinas_ o usuário poderá visualizar as rotinas que estarão disponíveis para o uso durante aquela tarefa.
 
-[[images/janela_tarefas.png|janela_tarefas]]
+[[/images/janela_tarefas.png|janela_tarefas]]
 
 Depois de escolher a rotina desejada precionar o botão _executar_. Ao final do processo aparecerá uma janela informando a quantidade de alterações criadas no banco de dados.
 
