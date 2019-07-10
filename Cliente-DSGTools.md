@@ -25,5 +25,5 @@ O usuário deve preencher as configurações do sistema, todos os parâmetros qu
 
 Ao final será criada uma camada de _flags_ a serem corrigidas.
 
-[[images/geração_flags.PNG|geração_flags]]
+[[images/geracao_flags.PNG|geracao_flags]]
 
