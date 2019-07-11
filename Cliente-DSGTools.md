@@ -17,7 +17,7 @@ O parâmetro _LOG FILE_ pode ser mantido em branco, o serviço do FME Manager pr
 
 Somente estarão disponíveis as últimas versões de cada workspace cadastrada no FME Manager.
 
-# Utilizando o FME Manager pelo DSGTools
+# Utilização pelo DSGTools
 
 O usuário deve preencher as configurações do sistema, todos os parâmetros que estiverem disponíveis (se estiver com parâmetro de _log_ este é o único que não deve ser preenchido) e clicar no botão executar.
 
