@@ -34,7 +34,8 @@
 ### [7- Cliente QGIS (DSGTools)](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools)
 
 [7.1 - DSGTools](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools#dsgtools)  
-[7.2 - Processo FME Manager](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools#processo-fme-manager) 
+[7.2 - Processo FME Manager](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools#processo-fme-manager)  
+[7.3 - Utilização pelo DSGTools](https://github.com/aquillas/fme_manager/wiki/Cliente-DSGTools#utilizando-o-fme-manager-pelo-dsgtools)
 
 
 ### [8- Integração com SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP)
@@ -42,6 +43,7 @@
 [8.1 - SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#sap)  
 [8.2 - Configuração Rotina FME](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#configura%C3%A7%C3%A3o-rotina-fme)  
 [8.3 - Configuração SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#configura%C3%A7%C3%A3o-rotina-fme)  
+[8.4 - Utilização pelo SAP](https://github.com/aquillas/fme_manager/wiki/Integra%C3%A7%C3%A3o-SAP#utiliza%C3%A7%C3%A3o-no-sap) 
 
 
 
